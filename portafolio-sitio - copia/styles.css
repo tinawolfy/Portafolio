@@ -1,0 +1,79 @@
+/* Portafolio Multimedia - Valentina, Diana y Frida */
+*{ box-sizing:border-box;margin:0}
+
+html,body{ min-height:100%;background:#000}
+
+body{ min-height:100vh;font-family:'Quicksand',sans-serif;display:flex;justify-content:center}
+
+.app{ position:relative;width:100%;max-width:400px;min-height:100vh}
+
+.view{ display:none;min-height:100vh;padding-bottom:110px}
+
+.view.on{ display:block}
+
+#inicio{ background:#001a2b}
+
+#inicio header{ background:#3d4f58;color:#fff;font:700 28px 'Itim';text-align:center;padding:calc(env(safe-area-inset-top,0px) + 32px) 0 26px;letter-spacing:1px}
+
+.cards{ padding:66px 16px 0;display:flex;flex-direction:column;gap:28px}
+
+.card{ position:relative;display:flex;align-items:center;height:116px;border-radius:22px;text-decoration:none;font:700 28px 'Itim';overflow:visible;padding-left:14px;border:2px solid}
+
+.card img{ width:92px;height:80px;object-fit:cover;border-radius:12px}
+
+.card span{ flex:1;text-align:center;letter-spacing:1px}
+
+.card .d{ position:absolute;right:-6px;top:-14px;font-size:44px;line-height:1;pointer-events:none}
+
+.c0{ background:#f0307f;border-color:#ffd23f;color:#ffd23f}
+
+.c1{ background:#14a398;border-color:#a5f77a;color:#ffd23f}
+
+.c2{ background:#a5f77a;border-color:#14a398;color:#f0307f}
+
+.c0 .d{ color:#ffd23f}
+.c1 .d{ color:#ffc61a}
+.c2 .d{ color:#14a398}
+
+.profile{ padding:14px 12px 0}
+
+.top{ display:flex;align-items:center;gap:14px;padding:14px;background:rgba(150,150,150,.55);border-radius:6px;backdrop-filter:blur(3px)}
+
+.top img{ width:96px;height:96px;border-radius:50%;background:#fff;flex:none;object-fit:cover}
+
+.top h2{ font:400 26px 'Itim';color:#fff;line-height:1.1}
+
+.top p{ font:400 18px 'Itim';color:#fff;margin-top:6px}
+
+.row{ display:flex;gap:16px;margin-top:26px}
+
+.panel{ background:rgba(150,150,150,.5);min-height:240px;padding:14px 10px;font-size:13px;line-height:1.4;color:#111;backdrop-filter:blur(3px)}
+
+.panel h3{ font:400 14px 'Permanent Marker';font-style:italic;margin-bottom:14px;color:#000}
+
+.panel.l{ flex:1.9}
+.panel.r{ flex:1}
+
+.lbl{ display:inline-block;margin:34px 0 14px;background:rgba(150,150,150,.6);padding:5px 24px 5px 24px;font:400 13px 'Permanent Marker';color:#000}
+
+.g{ display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+
+.g div,.w{ background:rgba(150,150,150,.5);aspect-ratio:1;backdrop-filter:blur(3px)}
+
+.w{ aspect-ratio:2.2/1;width:78%;margin-top:18px}
+
+.face{ position:absolute;right:50px;bottom:70px;font:700 14px 'Quicksand';color:#111;opacity:.8}
+
+.home{ position:fixed;left:0;right:0;bottom:0;height:calc(58px + env(safe-area-inset-bottom,0px));background:rgba(0,0,0,.55);display:flex;justify-content:center;align-items:flex-start;padding-top:6px;z-index:5;max-width:400px;margin:auto}
+
+.home a{ width:36px;height:36px;border-radius:50%;background:#000;border:2px solid #fff;display:grid;place-items:center}
+
+.home svg{ width:20px;height:20px;fill:#fff}
+
+.home.hide{ display:none}
+
+#valentina{ background:radial-gradient(circle at 80% 90%,#fff 0,#ffd6e8 30%,transparent 60%),linear-gradient(#fbe5ee,#f6a9c8)}
+
+#diana{ background:radial-gradient(circle at 80% 90%,#fff 0,#d0f5f0 30%,transparent 60%),linear-gradient(#d9f4f1,#7fd1c8)}
+
+#frida{ background:radial-gradient(circle at 80% 90%,#fff 0,#e1f9d5 30%,transparent 60%),linear-gradient(#e8fbe0,#a5e08f)}
